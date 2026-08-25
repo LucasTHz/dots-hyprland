@@ -49,9 +49,11 @@ if status is-interactive
     set -gx PATH $PATH $ANDROID_HOME/platform-tools
     set -gx PATH $PATH $ANDROID_HOME/emulator
     if test "$TERM" != "linux"
-        alias ls 'eza --icons'
+        alias ls 'eza --icons=auto'
     end
-
+    if test "$TERM" = "xterm-kitty"
+        alias ssh 'kitten ssh'
+    end
 end
 
 fish_add_path $HOME/.spicetify
