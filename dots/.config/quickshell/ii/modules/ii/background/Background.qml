@@ -131,7 +131,8 @@ Variants {
             StyledImage {
                 id: wallpaper
                 visible: opacity > 0 && !blurLoader.active
-                opacity: (status === Image.Ready && !bgRoot.wallpaperIsVideo) ? 1 : 0
+                // awww draws the wallpaper (with transitions); only show this one while locked (blur)
+                opacity: (status === Image.Ready && !bgRoot.wallpaperIsVideo && GlobalStates.screenLocked) ? 1 : 0
                 cache: false
                 smooth: false
 
