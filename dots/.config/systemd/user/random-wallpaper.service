@@ -1,0 +1,5 @@
+[Unit]
+Description=Troca de wallpaper aleatório
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/random-wallpaper

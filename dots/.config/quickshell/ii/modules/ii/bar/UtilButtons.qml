@@ -122,6 +122,18 @@ Item {
             }
         }
 
+        CircleUtilButton {
+            Layout.alignment: Qt.AlignVCenter
+            onClicked: Quickshell.execDetached([Quickshell.env("HOME") + "/.local/bin/random-wallpaper"])
+            MaterialSymbol {
+                horizontalAlignment: Qt.AlignHCenter
+                fill: 0
+                text: "wallpaper"
+                iconSize: Appearance.font.pixelSize.large
+                color: Appearance.colors.colOnLayer2
+            }
+        }
+
         Loader {
             active: Config.options.bar.utilButtons.showPerformanceProfileToggle
             visible: Config.options.bar.utilButtons.showPerformanceProfileToggle

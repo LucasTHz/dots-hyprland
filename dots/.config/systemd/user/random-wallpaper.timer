@@ -1,0 +1,7 @@
+[Unit]
+Description=Troca de wallpaper a cada hora
+[Timer]
+OnStartupSec=1h
+OnUnitActiveSec=1h
+[Install]
+WantedBy=timers.target
